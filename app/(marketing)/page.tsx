@@ -371,6 +371,29 @@ export default async function HomePage() {
         </div>
       </Section>
 
+      {/* Testimonial */}
+      <TestimonialLargeQuote
+        id="testimonial-pawcraft"
+        quote={
+          <p>
+            Every plan we sell is thirty training sessions written by AI. I used to worry that one bad retry loop would
+            drain our AI budget overnight. Now the plan generator runs on its own keyone key with a hard budget, and I can
+            see exactly what each plan costs us to make.
+          </p>
+        }
+        img={<Image src="/albert.jpg" alt="Albert Valentine, co-founder of PawCraftPlan.com" width={96} height={96} />}
+        name="Albert Valentine"
+        byline={
+          <>
+            Co-founder,{' '}
+            <a href="https://pawcraftplan.com" target="_blank" rel="noopener noreferrer" className="underline underline-offset-4">
+              PawCraftPlan.com
+            </a>{' '}
+            · AI dog training plans
+          </>
+        }
+      />
+
       {/* Who it's for */}
       <Section
         id="use-cases"
